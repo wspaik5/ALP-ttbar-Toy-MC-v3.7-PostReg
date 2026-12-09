@@ -1,0 +1,11 @@
+{
+ "per_seed_identical": true,
+ "scorecard_identical": true,
+ "json_identical_except_time": true,
+ "start_utc": "2026-12-09 07:29:56 UTC",
+ "runtime_s": 2206.0,
+ "per_seed_md5": "8ea9aca085146275d1033adb7ab83bb9",
+ "scorecard_md5": "e1fb9b0719cc39b2c38da1e267f16373",
+ "runner_md5": "14e4c89c0f2462ee1c916f0f1a5d2f15",
+ "source": "fresh copy of ALP-ttbar_Toy-MC_v3.7_Pre-Registration_Zenodo_2026-12-09.zip"
+}

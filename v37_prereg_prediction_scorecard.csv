@@ -1,0 +1,17 @@
+ID,Tier,Description,Criterion,Value,Status
+G0,Gate,Reproduction of the published v3.6 per-seed rows (seeds 100-149),,,PASS
+G1,Gate,"Structural checks (seeds 150-199, calibration 200-249)",,,PASS
+G2,Gate,Ceiling criterion for the two-stage optima,,,PASS
+C1,Core,"The cost rises monotonically across the fine scan (M, x = 0)",mean rho(0.97) < rho(0.965) < rho(0.96) < rho(0.955) < rho(0.95),"[1.0000010728, 1.0015288273, 1.0055752386, 1.0095772742, 1.013481731]",CONFIRMED
+C2,Core,"A 3.5% budget still costs under 0.5% (M, x = 0)",mean rho(0.965) < 1.005,1.0015288273,CONFIRMED
+C3,Core,"With a held-out threshold, the 3% budget costs under 1% (M, x = 0)",mean rho_ho(0.97) < 1.01,1.0000353271,CONFIRMED
+C4,Core,"Mean achieved signal retention is at least 96.5% at the 3% budget, held-out threshold (M, x = 0)",mean eps1_ho(0.97) >= 0.965,0.9699919732,CONFIRMED
+S1,Secondary,"The in-band share of lost signal falls monotonically (M, x = 0)",pooled share(0.97) > share(0.965) > share(0.96) > share(0.955) > share(0.95),"[0.7693315858, 0.7105451083, 0.5027823497, 0.4419195483, 0.4050127011]",CONFIRMED
+S2,Secondary,"Most lost signal still lies inside a band at a 4% budget (M, x = 0)","pooled in-band share of lost signal, eps* = 0.96, > 0.5",0.5027823497,CONFIRMED
+S3,Secondary,"Most lost signal lies outside the bands at 5% (v3.6 S4 refutation replicates) (M, x = 0)","pooled in-band share of lost signal, eps* = 0.95, < 0.5",0.4050127011,CONFIRMED
+S4,Secondary,"The 5% budget again costs more than 1% (M, x = 0)",mean rho(0.95) > 1.01,1.013481731,CONFIRMED
+S5,Secondary,"With a held-out threshold, the 3% budget sends under 30% to the full fit (M, x = 0)",mean f_fit_ho(0.97) < 0.30,0.1102156714,CONFIRMED
+S6,Secondary,"Held-out and in-sample costs agree at the 3% budget (M, x = 0)","|mean (UL_2s,ho - UL_2s) / UL_full at eps* = 0.97| < 0.002",3.42543e-05,CONFIRMED
+D1,Diagnostic,The cost at a 4% budget falls under the overlay (M),"mean rho(0.96, x = 400) < mean rho(0.96, x = 0)","[1.0019480975, 1.0055752386]",CONFIRMED
+D2,Diagnostic,"Mean achieved signal retention deviates from every held-out target by less than 0.5 pp (M, x = 0)",max over eps* of |mean eps1_ho - eps*| < 0.005,3.43144e-05,CONFIRMED
+OVERALL,,Overall verdict,,,SUPPORTED
